@@ -41,7 +41,7 @@ The Word2Vec neighbours pick up domain structure well. For example, *وزیر* (
 
 | Path | Contents |
 |---|---|
-| `i23-2583_Assignment2_DS-B.ipynb` | Full pipeline, all cells executed |
+| `urdu_nlp_pipeline.ipynb` | Full pipeline, all cells executed |
 | `data/` | POS and NER train/test splits (CoNLL format) |
 | `embeddings/` | `tfidf_matrix.npy`, `embeddings_w2v.npy`, `word2idx.json` |
 | `models/` | `bilstm_pos.pt`, `bilstm_ner.pt`, `transformer_cls.pt` |
